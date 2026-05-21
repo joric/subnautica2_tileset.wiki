@@ -1,5 +1,8 @@
 Welcome to the subnautica2_tileset wiki!
 
+* Live demo: https://joric.github.io/subnautica2_tileset
+* Source code: https://github.com/joric/subnautica2_tileset
+
 ## Tilesets
 
 ### Capture V1
