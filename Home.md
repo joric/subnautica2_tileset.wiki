@@ -10,6 +10,6 @@ Welcome to the subnautica2_tileset wiki!
 
 * Alpha version. Uses `TileCaptureRT_v1.lua`, `montage_16x16.cmd`, `make_tiles_vips.cmd`.
 * Source tile size 2048p, grid 16x16, chunk size 25600. Centered on observatory.
-* Map bounds in 25600 chunks: `{left:-17, top:8, right: -1, bottom: 24}`
+* Map bounds in chunks (multiply by 25600): `{left:-17, top:8, right: -1, bottom: 24}`
 * Destination tile size 512p, 6 zoom levels.
 * See https://github.com/joric/subnautica/wiki/ for details.
