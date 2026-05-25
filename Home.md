@@ -16,4 +16,4 @@ Welcome to the subnautica2_tileset wiki!
 
 ### Capture V2
 
-* Captured in 128k resolution (16 gigapixels). 32x15 chunks, 4096p tiles, lots of postprocessing, see scripts.
+* Captured in 128k resolution (16 gigapixels). 32x15 9375u chunks, 4096p tiles, lots of postprocessing, see scripts.
