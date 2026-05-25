@@ -13,3 +13,7 @@ Welcome to the subnautica2_tileset wiki!
 * Map bounds in chunks (multiply by 25600): `{left:-17, top:8, right: -1, bottom: 24}`
 * Destination tile size 512p, 6 zoom levels (32k map).
 * See https://github.com/joric/subnautica/wiki/ for details.
+
+### Capture V2
+
+* Captured in 32x15 chunks, 4096p tiles, lots of postprocessing, see scripts.
