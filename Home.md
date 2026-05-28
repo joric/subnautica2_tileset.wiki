@@ -17,3 +17,4 @@ Welcome to the subnautica2_tileset wiki!
 ### Capture V2
 
 * Captured in 128k resolution (16 gigapixels), 403 Mb. 32x15 9375u chunks, 4096p tiles, hand-drawn mask, see scripts.
+* Map bounds in 9375u chunks: grid 32x15, left: -41, top: 39.
