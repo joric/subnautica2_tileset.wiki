@@ -17,7 +17,7 @@ Welcome to the subnautica2_tileset wiki!
 ### Capture V2
 
 * Hand-drawn mask, (see scripts), map bounds in 9375u chunks: grid 32x15, left: -41, top: 39.
-* There is an issue with capture v2 alpha edges, use `vips resize a.v alpha.v 31.25 --kernel lanczos3  --vips-progress`.
 * Map image: 131072x131072 pixels, 512x512 tiles (webp+alpha, 75% compresion), 38397 files, 403 MB total.
 * Map size: 32x15 chunks (captured at 4096x4096 px), 9375 units each, 300000x140625 units, 3.0x1.406 km.
 * Total map size (approx.): map coverage vs biome texture ~150px/1024 = 6.82%, about 20x20 km.
+* There is an issue with capture v2 alpha edges, use `vips resize a.v alpha.v 31.25 --kernel lanczos3  --vips-progress`.
