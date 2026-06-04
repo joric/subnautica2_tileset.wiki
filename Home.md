@@ -23,10 +23,10 @@ TL;DR: I've made a UE4SS script that moves the camera around and captures the Re
 
 ### Capture V2
 
-* Script in question: https://github.com/joric/subnautica2_tileset/blob/main/scripts/TileCaptureRT_v2.lua
-* Building tiles: https://github.com/joric/subnautica2_tileset/blob/main/scripts/CaptureConvert_V2.cmd
 * Hand-drawn mask, (see scripts), map bounds in 9375u chunks: grid 32x15, left: -41, top: 39.
 * Map image: 131072x131072 pixels, 512x512 tiles (webp+alpha, 75% compresion), 38397 files, 403 MB total.
 * Map size: 32x15 chunks (captured at 4096x4096 px), 9375 units each, 300000x140625 units, 3.0x1.406 km.
 * Total map size (approx.): map coverage vs biome texture ~150px/1024 = 6.82%, about 20x20 km.
 * To fix alpha edges use resize instead of thumbnail, `vips resize a.v alpha.v 32` (force pushed on Jun 1 2026).
+* Script in question: https://github.com/joric/subnautica2_tileset/blob/main/scripts/TileCaptureRT_v2.lua
+* Building tiles: https://github.com/joric/subnautica2_tileset/blob/main/scripts/CaptureConvert_V2.cmd
