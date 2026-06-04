@@ -10,6 +10,10 @@ Welcome to the subnautica2_tileset wiki!
 
 TL;DR: I've made a UE4SS script that moves the camera around and captures the RenderTarget into tiles.
 
+* Script in question: https://github.com/joric/subnautica2_tileset/blob/main/scripts/TileCaptureRT_v2.lua
+* Building tiles: https://github.com/joric/subnautica2_tileset/blob/main/scripts/CaptureConvert_V2.cmd
+* Reddit: https://www.reddit.com/r/subnautica/comments/1tqt0uz/subnautica_2_map_in_full_128k_resolution
+
 ## Tilesets
 
 ### Capture V1
@@ -27,6 +31,3 @@ TL;DR: I've made a UE4SS script that moves the camera around and captures the Re
 * Map size: 32x15 chunks (captured at 4096x4096 px), 9375 units each, 300000x140625 units, 3.0x1.406 km.
 * Total map size (approx.): map coverage vs biome texture ~150px/1024 = 6.82%, about 20x20 km.
 * To fix alpha edges use resize instead of thumbnail, `vips resize a.v alpha.v 32` (force pushed on Jun 1 2026).
-* Script in question: https://github.com/joric/subnautica2_tileset/blob/main/scripts/TileCaptureRT_v2.lua
-* Building tiles: https://github.com/joric/subnautica2_tileset/blob/main/scripts/CaptureConvert_V2.cmd
-* Reddit: https://www.reddit.com/r/subnautica/comments/1tqt0uz/subnautica_2_map_in_full_128k_resolution
