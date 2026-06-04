@@ -6,10 +6,9 @@ Welcome to the subnautica2_tileset wiki!
 
 ## General Info
 
-* The whole process is described on the wiki here: https://github.com/joric/subnautica/wiki/
-
 TL;DR: I've made a UE4SS script that moves the camera around and captures the RenderTarget into tiles.
 
+* The whole process is described on the wiki here: https://github.com/joric/subnautica/wiki/
 * Script in question: https://github.com/joric/subnautica2_tileset/blob/main/scripts/TileCaptureRT_v2.lua
 * Building tiles: https://github.com/joric/subnautica2_tileset/blob/main/scripts/CaptureConvert_V2.cmd
 * Reddit: https://www.reddit.com/r/subnautica/comments/1tqt0uz/subnautica_2_map_in_full_128k_resolution
