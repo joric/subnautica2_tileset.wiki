@@ -11,7 +11,7 @@ TL;DR: I've made a UE4SS script that moves the camera around and captures the Re
 * The whole process is described on the wiki here: https://github.com/joric/subnautica/wiki/
 * Reddit: https://www.reddit.com/r/subnautica/comments/1tqt0uz/subnautica_2_map_in_full_128k_resolution
 
-Processing a 128k tileset needs about 150 GB of scratch space on disk. 256k would need at least 4x more for all the raw bitmap layers and alpha data. A fast SSD helps a lot too.
+Processing a 128k tileset took about 150 GB of scratch space on disk. 256k would need at least 4x more for all the raw bitmap layers and alpha data. A fast SSD helps a lot too.
 
 ## Tilesets
 
