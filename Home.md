@@ -3,6 +3,7 @@ Welcome to the subnautica2_tileset wiki!
 * Live demo: https://joric.github.io/subnautica2_tileset
 * Source code: https://github.com/joric/subnautica2_tileset
 * Experimental map: https://joric.github.io/subnautica
+* Technical wiki: https://github.com/joric/subnautica/wiki/
 
 ## General Info
 
